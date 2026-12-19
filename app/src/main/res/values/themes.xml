@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">BB-BOX</string>
+    <string name="slider_value">%1$s\u0020\u0020\u0020\u0020%2$s</string>
+    <color name="launcher_background">#081937</color>
+    <style name="Theme.Cinema" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#7FE8FF</item>
+        <item name="android:windowBackground">#050D21</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="Theme.Cinema.Screen" parent="android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

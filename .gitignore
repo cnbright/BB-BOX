@@ -1,0 +1,44 @@
+# Android Studio and Gradle
+.gradle/
+.idea/
+.kotlin/
+**/build/
+*.iml
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local credentials and release signing
+.signing/
+.env
+.env.*
+!.env.example
+keystore.properties
+signing.properties
+release.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pk8
+*.pem
+*.key
+adbkey
+adbkey.pub
+
+# Generated packages, emulator files and local publishing outputs
+/.work/
+/dist/
+/tmp/
+/output/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.hprof
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
